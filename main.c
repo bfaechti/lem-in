@@ -6,11 +6,12 @@
 /*   By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 12:02:14 by bfaechti          #+#    #+#             */
-/*   Updated: 2026/12/22 12:19:59 by bfaechti         ###   ########.fr       */
+/*   Updated: 2026/12/22 12:40:37 by bfaechti         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Parsing/parsing_lem-in.h"
+#include "Visual/visual.h"
 
 /* Main  de test a suppr pour la version final */
 int main(int argc, char **argv)
@@ -63,6 +64,8 @@ int main(int argc, char **argv)
         printf("\n");
         room = room->next;
     }
+
+	display_Farm(farm);
 
     free_Farm(farm);
     printf("Memory freed successfully.\n");
