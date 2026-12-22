@@ -6,17 +6,11 @@
 /*   By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 14:10:22 by bfaechti          #+#    #+#             */
-/*   Updated: 2026/12/21 14:33:04 by bfaechti         ###   ########.fr       */
+/*   Updated: 2026/12/22 12:27:19 by bfaechti         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "parsing_lem-in.h"
-
-
-#include "parsing_lem-in.h"
-#include <ctype.h>
-#include <errno.h>
-#include <limits.h>
 
 /* Convert a string into an integer */
 static int parse_int(char *str, int *value)
