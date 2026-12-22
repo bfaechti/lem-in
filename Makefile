@@ -3,32 +3,46 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: nkieffer <nkieffer@student.42.fr>          +#+  +:+       +#+         #
+#    By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/18 14:33:47 by nkieffer          #+#    #+#              #
-#    Updated: 2026/12/18 14:33:49 by nkieffer         ###   ########.fr        #
+#    Updated: 2026/12/22 12:55:24 by bfaechti         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = pipex
+
+NAME = lem-in
+
 CC = cc
 CFLAGS = -Wall -Wextra -Werror -g3
-SOURCES = main.c \
 
-OBJS = $(SOURCES:.c=.o)
+SRCS = main.c \
+       Parsing/parse.c \
+       Parsing/room.c \
+       Parsing/corridor.c \
+       Parsing/free.c \
+       Visual/visual.c \
+       Visual/visual_utils.c \
+       Visual/visual_draw.c
 
-all : $(NAME)
+OBJ_DIR = objs
+OBJS = $(SRCS:%.c=$(OBJ_DIR)/%.o)
 
-$(NAME) : $(OBJS)
-	$(CC) $(OBJS) libft.a -o $(NAME) 
+all: $(NAME)
 
+$(NAME): $(OBJS)
+	$(CC) $(CFLAGS) $(OBJS) libft.a -o $(NAME)
 
-clean :
-	rm -rf $(OBJS)
+$(OBJ_DIR)/%.o: %.c
+	@mkdir -p $(dir $@)
+	$(CC) $(CFLAGS) -c $< -o $@
 
-fclean : clean
+clean:
+	rm -rf $(OBJ_DIR)
+
+fclean: clean
 	rm -f $(NAME)
 
-re : fclean all
+re: fclean all
 
-.PHONY : all clean fclean re
+.PHONY: all clean fclean re
