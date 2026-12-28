@@ -1,0 +1,13 @@
+3
+# Map de test avec commentaires
+##start
+entrance 0 0
+middle 1 0
+# Une autre salle
+upper 1 1
+##end
+exit 2 0
+entrance-middle
+middle-upper
+upper-exit
+middle-exit
