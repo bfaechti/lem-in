@@ -6,11 +6,11 @@
 #    By: nkieffer <nkieffer@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/18 14:33:47 by nkieffer          #+#    #+#              #
-#    Updated: 2026/12/18 14:33:49 by nkieffer         ###   ########.fr        #
+#    Updated: 2026/12/18 15:40:36 by nkieffer         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = pipex
+NAME = lem-in
 CC = cc
 CFLAGS = -Wall -Wextra -Werror -g3
 SOURCES = main.c \
