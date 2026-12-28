@@ -60,6 +60,7 @@ struct Farm
 Room *create_Room(char *name, int x, int y);
 Room *find_Room(Farm *farm, char *name);
 int add_Room(Farm *farm, Room *room);
+int calculate_distances_to_end(Farm *farm);
 
 /* corridor.c */
 int connect_Rooms(Room *a, Room *b);

@@ -255,6 +255,9 @@ Farm *parse_Farm(FILE *file)
 	if (parse_corridors(file, farm) == -1)
 		goto error;
 
+	if (calculate_distances_to_end(farm) == -1)
+		goto error;
+
 	return (farm);
 
 error:

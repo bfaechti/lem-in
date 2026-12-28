@@ -6,7 +6,7 @@
 /*   By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 12:53:25 by bfaechti          #+#    #+#             */
-/*   Updated: 2026/12/22 13:04:00 by bfaechti         ###   ########.fr       */
+/*   Updated: 2026/12/28 15:12:20 by bfaechti         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,7 @@ void draw_room(Canvas *canvas, Room *room, Farm *farm, Position pos)
 	else if (room == farm->end)
 		snprintf(label, sizeof(label), "[END]");
 	else
-		snprintf(label, sizeof(label), "[%s]", room->name);
+		snprintf(label, sizeof(label), "[%s, %d]", room->name, room->distance);
 
 	len = (int)strlen(label);
 	start = pos.x - len / 2;

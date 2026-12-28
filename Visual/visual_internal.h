@@ -6,7 +6,7 @@
 /*   By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 12:52:25 by bfaechti          #+#    #+#             */
-/*   Updated: 2026/12/22 13:06:34 by bfaechti         ###   ########.fr       */
+/*   Updated: 2026/12/28 15:06:38 by bfaechti         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,11 +23,11 @@ typedef struct s_position
 
 typedef struct s_canvas
 {
-	char	*data;
+	char *data;
 	int	 width;
 	int	 height;
 	int	 min_x;
-	int		max_x;
+	int	 max_x;
 	int	 max_y;
 }   Canvas;
 

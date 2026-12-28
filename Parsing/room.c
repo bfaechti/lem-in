@@ -77,3 +77,59 @@ int add_Room(Farm *farm, Room *room)
 
 	return (0);
 }
+
+int calculate_distances_to_end(Farm *farm)
+{
+	Room *room;
+	Corridor *corridor;
+	Room **queue;
+	size_t room_count;
+	size_t head;
+	size_t tail;
+
+	if (!farm || !farm->rooms || !farm->end)
+		return (-1);
+	room_count = 0;
+	room = farm->rooms;
+	while (room)
+	{
+		room->distance = -1;
+		room_count++;
+		room = room->next;
+	}
+	if (room_count > (size_t)-1 / sizeof(*queue))
+		return (-1);
+	queue = malloc(room_count * sizeof(*queue));
+	if (!queue)
+		return (-1);
+	head = 0;
+	tail = 0;
+	farm->end->distance = 0;
+	queue[tail++] = farm->end;
+	while (head < tail)
+	{
+		room = queue[head++];
+		corridor = room->corridors;
+		while (corridor)
+		{
+			if (!corridor->destination)
+			{
+				free(queue);
+				return (-1);
+			}
+			if (corridor->destination->distance == -1)
+			{
+				if (tail >= room_count || room->distance == INT_MAX)
+				{
+					free(queue);
+					return (-1);
+				}
+				corridor->destination->distance = room->distance + 1;
+				queue[tail++] = corridor->destination;
+			}
+			corridor = corridor->next;
+		}
+	}
+	free(queue);
+	return (0);
+}

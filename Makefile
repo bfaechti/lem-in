@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: nkieffer <nkieffer@student.42.fr>          +#+  +:+       +#+         #
+#    By: bfaechti <benjamin.faechtig@gmail.com>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/18 14:33:47 by nkieffer          #+#    #+#              #
-#    Updated: 2026/12/28 12:01:17 by nkieffer         ###   ########.fr        #
+#    Updated: 2026/12/28 14:17:29 by bfaechti         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
